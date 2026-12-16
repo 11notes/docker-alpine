@@ -3,7 +3,7 @@
   "name": "alpine",
   "root": "/",
   "semver": {
-    "version": "3.25.0",
+    "version": "3.25.1",
     "stable": "3.24"
   },
   "readme": {
